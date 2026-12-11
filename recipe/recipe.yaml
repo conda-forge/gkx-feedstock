@@ -28,12 +28,12 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy
-    - jax >=0.10.1
-    - jaxlib >=0.10.1
+    - jax >=0.6.2
+    - jaxlib >=0.6.2
     - matplotlib-base
     - scipy
     - netcdf4
-    - solvax >=0.35.0
+    - solvax >=0.37.0
     - booz-xform-jax >=0.4.3
     - tqdm
 
