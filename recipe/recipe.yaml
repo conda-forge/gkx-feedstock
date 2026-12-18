@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.11.0"
+  version: "2.12.0"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gkx/gkx-${{ version }}.tar.gz
-  sha256: 4689522d62408d52b70ed7568316ae3eabf5227557438f32720109521b4ea9e3
+  sha256: 6413a91a5048812658b5fa5c08044a0b538ff8c4b491046c039cb58268d5c9c3
 
 build:
   number: 0
