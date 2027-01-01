@@ -18,7 +18,7 @@ build:
   script: ${{ PYTHON }} -m pip install . -vv
   python:
     entry_points:
-      - gkx = gkx.cli:main
+      - gkx = gkx.__main__:main
 
 requirements:
   host:
