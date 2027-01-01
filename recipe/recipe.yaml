@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.12.1"
+  version: "2.12.2"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gkx/gkx-${{ version }}.tar.gz
-  sha256: de5ee7f1000f912afd9c8c71a2452bb6b13dd73b437cdf91ebf27c14127f98cf
+  sha256: 216577caeaaee19c7aa08f07ced7688a23041472e68b37a4680dc08ef9caf25f
 
 build:
   number: 0
@@ -18,7 +18,7 @@ build:
   script: ${{ PYTHON }} -m pip install . -vv
   python:
     entry_points:
-      - gkx = gkx.cli:main
+      - gkx = gkx.__main__:main
 
 requirements:
   host:
@@ -33,7 +33,7 @@ requirements:
     - matplotlib-base
     - scipy
     - netcdf4
-    - solvax >=0.37.0
+    - solvax >=0.44.1
     - booz-xform-jax >=0.4.3
     - tqdm
 
